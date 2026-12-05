@@ -1,8 +1,8 @@
 {
-     "versionCode": 23,
-     "versionName": "3.3",
-     "apkUrl": "https://github.com/abinash1536-m/streamx-updates/releases/download/v3.3/StreamX-3.3.apk",
+     "versionCode": 24,
+     "versionName": "3.4",
+     "apkUrl": "https://github.com/abinash1536-m/streamx-updates/releases/download/v3.4/StreamX-3.4.apk",
      "notes": "update with sharing option and pip 🚀",
-     "sha256": "7a853fdf3ce1e487d697e9898eb8a6041a14fa29a33e38f83403d86bf0898725",
+     "sha256": "d55fc638f8cf00a4ff38ee443d21e471c8b9ac1c968397e6e5ed25ff95cab167",
      "mandatory": false
    }
